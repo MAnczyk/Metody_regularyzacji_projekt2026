@@ -27,7 +27,7 @@ Przyjmujemy model liniowy $Y=X\beta+\epsilon$ gdzie $X\sim\mathcal{N}(0,\Sigma)$
 Poddaliśmy analizie dwa zbiory, zawierające dane o różnych charakterze:
 
 -   **zbiór *eyedata*** (pakiet *flare*): wysokowymiarowy zbiór ekspresji genów ($n=120$, $p=200$, $p>n$)
--   **zbiór *Hitters*** (pakiet *ISLR*): zbiór wynagrodzeń zawodników MLB ($n=263$, $p=19$, $n>p$) z silną współliniowością statystyk kariery
+-   **zbiór *Hitters*** (pakiet *ISLR*): zbiór wynagrodzeń zawodników MLB ($n=322$, $p=19$, $n>p$) z silną współliniowością statystyk kariery
 -   **Metryki oceny**: $\mathrm{MSE}$, obciążenie predykcji - $\mathrm{Bias}$, współczynnik determinacji $\mathrm{R}^2$ zwizualizowane na wykresach pudełkowych oraz umieszczone w tabelach w formacie "*średnia (mediana)".*
 
 ## Uruchomienie
